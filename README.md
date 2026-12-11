@@ -1,1 +1,1 @@
-# created an aap to create emails using gemini api key
+# created an app to create emails using gemini api key
